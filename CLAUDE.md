@@ -4,7 +4,7 @@ This file guides Claude Code when working in this repository.
 
 ## Status
 
-M0 in progress: PRD (`docs/prd.md`), repo and board setup, and the local model test (gpt-oss:20b vs Qwen3 8B on 5 contracts). Read the PRD before any work; it is the source of truth for scope. `docs/architecture.md` joins it at M1. User stories live on the GitHub Projects board. Anything not in PRD §7 "Scope" goes to the board's "Later" column, not into code.
+M0 in progress: PRD (`docs/prd.md`), repo and board setup, and the local model test (gpt-oss:20b vs Qwen3 8B on 5 contracts). Read the PRD before any work; it is the source of truth for scope. `docs/architecture.md` joins it at M1. User stories live on the GitHub Projects board. Anything not in PRD §7 "Scope" goes to the board's "Backlog" column, not into code.
 
 ## How we work (spec-driven, test first, in chunks)
 
