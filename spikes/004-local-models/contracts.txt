@@ -1,0 +1,7 @@
+# The 5 CUAD v1 contracts for spikes #4 and #5 (files in data/cuad/CUAD_v1/full_contract_txt/).
+# Estimated tokens = characters / 4; Ollama reports the real count. Labels = how many of the 9 CUAD labels behind our 5 fields have an answer.
+CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT.txt  # short, ~3.8K tokens, 8/9 labels
+BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement.txt  # medium, ~9.3K tokens, 9/9 labels
+VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT.txt  # medium, ~11.5K tokens, 9/9 labels
+Sonos, Inc. - Manufacturing Agreement .txt  # long, ~27.3K tokens, 9/9 labels
+ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement.txt  # long, ~28.7K tokens, 9/9 labels
